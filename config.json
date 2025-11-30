@@ -1,0 +1,7 @@
+{
+  "provider" : "https://forno.celo.org",
+  "address": "",
+  "private_key": "",
+  "gas_limit": 300000,
+  "gas_price": 6.5
+}
